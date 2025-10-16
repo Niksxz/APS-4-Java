@@ -24,7 +24,6 @@ public class Controle {
         String HoraAtualFormatada = new SimpleDateFormat("dd/MM/yyyy HH:mm:ss").format(HoraAtual);
         listaDados.add(HoraAtualFormatada);
         
-        
         /*Instancia a camada DAL*/
         DadosDAO dados = new DadosDAO();
         dados.salvarDados(listaDados);

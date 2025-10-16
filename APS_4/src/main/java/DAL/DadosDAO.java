@@ -26,7 +26,7 @@ public class DadosDAO {
         Connection con = conexao.conectar();
 
         if (con == null) {
-            System.out.println("⚠️ Não foi possível conectar ao banco. Verifique as credenciais ou o driver.");
+            System.out.println("Não foi possível conectar ao banco. Verifique as credenciais ou o driver.");
             System.out.println(conexao.mensagem);
             return;
         }
